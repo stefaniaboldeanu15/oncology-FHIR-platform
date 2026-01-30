@@ -5,35 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="479b5ca2-d62f-46d8-a816-768d0dbf2991" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/CancerRiskAssessmentDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/CancerStageDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/HistologicGradeBehaviorTypeDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/HumanSpecimenDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/PrimaryCancerConditionDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/SecondaryCancerConditionDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/TNMStageGroupDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/TumorMarkerTestDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/disease/TumorMorphologyDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/genomic/GenomicRegionStudiedDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/genomic/GenomicReportDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/genomic/GenomicVariantDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/outcome/TumorSummaryDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/patient/PatientClinicalSummaryDto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/patient/PatientDashboardDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/patient/PatientProfileDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/practitioner/PractitionerPatientDetailDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/practitioner/PractitionerPatientSummaryDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/practitioner/PractitionerProfileDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/treatment/CancerRelatedMedicationAdministrationDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/treatment/CancerRelatedMedicationRequestDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/treatment/CancerRelatedSurgicalProcedureDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/dto/treatment/RadiotherapyCourseSummaryDTO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/mapper/jj.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/mapper/treatment/CancerRelatedMedicationAdministrationMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/org/app/oncologyfhir/mapper/outcome/TumorSummaryMapper.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,18 +28,18 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "stefaniaboldeanu15"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;stefaniaboldeanu15&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/stefaniaboldeanu15/oncology-FHIR-platform.git",
-    "accountId": "580062c3-92ba-4295-a95c-7c829b6ec836"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/stefaniaboldeanu15/oncology-FHIR-platform.git&quot;,
+    &quot;accountId&quot;: &quot;580062c3-92ba-4295-a95c-7c829b6ec836&quot;
   }
-}]]></component>
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -87,12 +60,15 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "git-widget-placeholder": "backend",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "#1 on backend",
+    "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RunManager">
@@ -114,6 +90,14 @@
     </attachedChunks>
   </component>
   <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="479b5ca2-d62f-46d8-a816-768d0dbf2991" name="Changes" comment="" />
+      <created>1769098284424</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769098284424</updated>
+      <workItem from="1769098292223" duration="2007000" />
+    </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
